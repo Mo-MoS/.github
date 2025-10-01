@@ -8,15 +8,15 @@ This is the home of all sources for the MoMoS hardware.
 
 The eurorack repository contains the modules of MoMoS.
 
-![Modules overview](../../eurorack/pics/overview_1_small.jpg)
+![Modules overview](https://github.com/Mo-MoS/eurorack/blob/main/pics/overview_1_small.jpg)
 
 ## simpleMix v1.0
-![simpleMix v1.0 Front](../../eurorack/pics/simpleMix_front_v1.0.jpg)
-![simpleMix v1.0 Back](../../eurorack/pics/simpleMix_back_v1.0.jpg)
+![simpleMix v1.0 Front](https://github.com/Mo-MoS/eurorack/pics/simpleMix_front_v1.0.jpg)
+![simpleMix v1.0 Back](https://github.com/Mo-MoS/eurorack/pics/simpleMix_back_v1.0.jpg)
 
 ## cloner v1.0
-![cloner v1.0 Front](../../eurorack/pics/cloner_front_v1.0.jpg)
-![cloner v1.0 Back](../../eurorack/pics/cloner_back_v1.0.jpg)
+![cloner v1.0 Front](https://github.com/Mo-MoS/eurorack/pics/cloner_front_v1.0.jpg)
+![cloner v1.0 Back](https://github.com/Mo-MoS/eurorack/pics/cloner_back_v1.0.jpg)
 
 ## controllers
 
