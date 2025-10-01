@@ -1,4 +1,4 @@
-![MoMoS Logo](pics/logo_1_bigger.jpg)
+![MoMoS Logo](pics/logo_1_small_landscape.jpg)
 
 # Mossys Modular Synthesizers
 
