@@ -10,11 +10,11 @@ The eurorack repository contains the modules of MoMoS.
 
 ![Modules overview](https://github.com/Mo-MoS/eurorack/blob/main/pics/overview_1_small.jpg)
 
-## simpleMix v1.0
+#### simpleMix v1.0
 ![simpleMix v1.0 Front](https://github.com/Mo-MoS/eurorack/blob/main/pics/simpleMix_front_v1.0.jpg)
 ![simpleMix v1.0 Back](https://github.com/Mo-MoS/eurorack/blob/main/pics/simpleMix_back_v1.0.jpg)
 
-## cloner v1.0
+#### cloner v1.0
 ![cloner v1.0 Front](https://github.com/Mo-MoS/eurorack/blob/main/pics/cloner_front_v1.0.jpg)
 ![cloner v1.0 Back](https://github.com/Mo-MoS/eurorack/blob/main/pics/cloner_back_v1.0.jpg)
 
